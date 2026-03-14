@@ -375,7 +375,7 @@ public class student extends javax.swing.JFrame {
 
     private void bnEditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bnEditActionPerformed
 
-    
+    bnEdit.setEnabled(false);
     bnAdd.setEnabled(false);
     bnDelete.setEnabled(true);
     bnSearch.setEnabled(false);
