@@ -35,7 +35,7 @@ public class Login extends javax.swing.JFrame {
         BnRegister = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("LOG IN FORM");
+        setTitle("LOGIN FORM");
 
         jLabel1.setFont(new java.awt.Font("Arial Black", 1, 24)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(51, 204, 0));
@@ -130,7 +130,7 @@ public class Login extends javax.swing.JFrame {
 
 }else{
 
-    JOptionPane.showMessageDialog(this,"No account found. Please register first.");
+    JOptionPane.showMessageDialog(this,"Incorrect username/password: Please try again or register an account.");
 
 }
 

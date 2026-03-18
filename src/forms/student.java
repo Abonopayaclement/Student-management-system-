@@ -381,7 +381,7 @@ public class student extends javax.swing.JFrame {
     bnDelete.setEnabled(true);
     bnSearch.setEnabled(false);
     bnSave.setEnabled(true);
-    tfStudentid.setEnabled(false);
+    
     tfStudentid.setEnabled(true);
     tfSurname.setEnabled(true);
     tfOther.setEnabled(true);
